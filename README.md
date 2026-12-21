@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Smart EV Charging Network Manager is a Python-based, console-driven charging network management application developed as an incremental capstone project.
+Smart EV Charging Network Manager is a Python-based, console-driven charging network management application developed as an capstone project.
 
 The application connects to Microsoft SQL Server and supports persistent management of charging stations, chargers, drivers, vehicles, reservations, charging sessions, and invoices.
 
