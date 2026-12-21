@@ -77,7 +77,6 @@ The database includes the `vw_station_utilization` view and was initially popula
 - Defined the abstract service contract `IEVNetworkService(ABC)` in `dao/ev_network_service.py`.
 - Created the custom exception hierarchy in `exception/ev_exceptions.py` (base exception plus 6 specific exceptions).
 - Implemented `EVNetworkServiceImpl` with parameterised SQL queries, `decimal.Decimal` precision, atomic commit/rollback transactions, and business rules BR1–BR4.
-- Removed unused MongoDB dependencies so the project runs exclusively on Microsoft SQL Server.
 - Milestone tag: `sprint-2`
 
 ### Sprint 3 — Application, Testing and Delivery
@@ -105,12 +104,6 @@ python -m main.main_module
 Run the unit test suite:
 python -m unittest discover -s tests -v
 
-## Known Limitations
-
-- MongoDB activity logging was omitted in this deployment to run exclusively on Microsoft SQL Server.
-- The application does not yet provide an authenticated role-based login separating Driver and Station Operator workflows.
-- Station utilization percentage is normalized against a fixed baseline of 10 reservation slots per charger.
-- Report and search methods return dictionaries rather than domain entity objects.
 
 ## Conclusion
 
